@@ -1,17 +1,18 @@
 import { notFound } from 'next/navigation'
-import { categories } from '@/lib/gallery-data'
+import { getCategories, getCategory } from '@/lib/cms'
 import { WorkView } from '@/components/WorkView'
 
 type Props = {
   params: { slug: string }
 }
 
-export function generateStaticParams() {
-  return categories.map((c) => ({ slug: c.slug }))
+export async function generateStaticParams() {
+  const cats = await getCategories()
+  return cats.map((c) => ({ slug: c.slug }))
 }
 
-export function generateMetadata({ params }: Props) {
-  const category = categories.find((c) => c.slug === params.slug)
+export async function generateMetadata({ params }: Props) {
+  const category = await getCategory(params.slug)
   if (!category) return {}
   return {
     title: `${category.title} — Anup Paul`,
@@ -19,13 +20,16 @@ export function generateMetadata({ params }: Props) {
   }
 }
 
-export default function WorkPage({ params }: Props) {
-  const idx = categories.findIndex((c) => c.slug === params.slug)
+export default async function WorkPage({ params }: Props) {
+  const cats = await getCategories()
+  const idx = cats.findIndex((c) => c.slug === params.slug)
   if (idx === -1) notFound()
 
-  const category = categories[idx]
-  const prev = categories[(idx - 1 + categories.length) % categories.length]
-  const next = categories[(idx + 1) % categories.length]
+  const category = await getCategory(params.slug)
+  if (!category) notFound()
+
+  const prev = cats[(idx - 1 + cats.length) % cats.length]
+  const next = cats[(idx + 1) % cats.length]
 
   return (
     <WorkView

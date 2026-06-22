@@ -3,9 +3,16 @@ const nextConfig = {
   images: {
     remotePatterns: [
       {
+        // Legacy image source — kept during the WordPress migration.
         protocol: 'https',
         hostname: 'anuppaulmfiap.com',
         pathname: '/**',
+      },
+      {
+        // Local WordPress dev site (Local by WP Engine, e.g. anup-portfolio.local).
+        protocol: 'http',
+        hostname: '*.local',
+        pathname: '/wp-content/uploads/**',
       },
     ],
   },

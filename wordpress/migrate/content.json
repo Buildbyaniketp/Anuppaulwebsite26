@@ -1,0 +1,1551 @@
+{
+  "categories": [
+    {
+      "slug": "portraits",
+      "title": "PORTRAITS",
+      "description": "Studied faces and quiet character — portraiture made across Kolkata and beyond.",
+      "order": 0,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/updated/por1.jpg",
+          "alt": "Portrait by Anup Paul, 1",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por2.jpg",
+          "alt": "Portrait by Anup Paul, 2",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por3.jpg",
+          "alt": "Portrait by Anup Paul, 3",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por4.jpg",
+          "alt": "Portrait by Anup Paul, 4",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por5.jpg",
+          "alt": "Portrait by Anup Paul, 5",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por6.jpg",
+          "alt": "Portrait by Anup Paul, 6",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por7.jpg",
+          "alt": "Portrait by Anup Paul, 7",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por8.jpg",
+          "alt": "Portrait by Anup Paul, 8",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por9.jpg",
+          "alt": "Portrait by Anup Paul, 9",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por10.jpg",
+          "alt": "Portrait by Anup Paul, 10",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por11.jpg",
+          "alt": "Portrait by Anup Paul, 11",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por12.jpg",
+          "alt": "Portrait by Anup Paul, 12",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por13.jpg",
+          "alt": "Portrait by Anup Paul, 13",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por14.jpg",
+          "alt": "Portrait by Anup Paul, 14",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por15.jpg",
+          "alt": "Portrait by Anup Paul, 15",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por16.jpg",
+          "alt": "Portrait by Anup Paul, 16",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por17.jpg",
+          "alt": "Portrait by Anup Paul, 17",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por18.jpg",
+          "alt": "Portrait by Anup Paul, 18",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por19.jpg",
+          "alt": "Portrait by Anup Paul, 19",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por20.jpg",
+          "alt": "Portrait by Anup Paul, 20",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por21.jpg",
+          "alt": "Portrait by Anup Paul, 21",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por22.jpg",
+          "alt": "Portrait by Anup Paul, 22",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por23.jpg",
+          "alt": "Portrait by Anup Paul, 23",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por24.jpg",
+          "alt": "Portrait by Anup Paul, 24",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por25.jpg",
+          "alt": "Portrait by Anup Paul, 25",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por26.jpg",
+          "alt": "Portrait by Anup Paul, 26",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por27.jpg",
+          "alt": "Portrait by Anup Paul, 27",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por28.jpg",
+          "alt": "Portrait by Anup Paul, 28",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por29.jpg",
+          "alt": "Portrait by Anup Paul, 29",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por30.jpg",
+          "alt": "Portrait by Anup Paul, 30",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por31.jpg",
+          "alt": "Portrait by Anup Paul, 31",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por32.jpg",
+          "alt": "Portrait by Anup Paul, 32",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por33.jpg",
+          "alt": "Portrait by Anup Paul, 33",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por34.jpg",
+          "alt": "Portrait by Anup Paul, 34",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/por35.jpg",
+          "alt": "Portrait by Anup Paul, 35",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_0.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_1.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_2.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_3.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_4.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_5.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_6.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_7.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_8.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_9.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_10.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_11.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_12.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/PORTRAIT_13.jpg",
+          "alt": "Portrait session by Anup Paul",
+          "width": 800,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "people",
+      "title": "PEOPLE",
+      "description": "Life observed in the open: the everyday dignity of people at work and rest.",
+      "order": 1,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe1_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe2_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe3_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe4_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe5_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe6_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe7_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe8_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe9_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe10_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe11_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe12_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe13_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe14_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe15_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe16_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe17_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe18_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe19_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe20_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe21_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe22_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe23_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe24_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe25_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/pe26_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p1_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p2_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p3_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p4_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p5_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/p6_big.jpg",
+          "alt": "People photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "nature",
+      "title": "NATURE",
+      "description": "The natural world in close attention — texture, light, and fleeting moment.",
+      "order": 2,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/images/n1_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/n2_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/n3_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/n4_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/n5_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/n6_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n1_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n2_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n3_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n4_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n5_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/n6_big.jpg",
+          "alt": "Nature photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "landscape",
+      "title": "LANDSCAPE",
+      "description": "Wide country and changing weather, composed with a painter’s patience.",
+      "order": 3,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/images/la1_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/la2_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/la3_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/la4_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/la5_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/la6_big.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/LANDSCAPE_1.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/LANDSCAPE_2.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/LANDSCAPE_3.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/LANDSCAPE_4.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/LANDSCAPE_5.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la1.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la2.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la3.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la4.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la5.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la6.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la7.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la8.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la9.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la10.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la11.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la12.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la13.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la14.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la15.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la16.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la17.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la18.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la19.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la20.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la21.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la22.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/la23.jpg",
+          "alt": "Landscape photography by Anup Paul",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "fashion",
+      "title": "FASHION",
+      "description": "Form, fabric, and gesture — editorial and studio fashion work.",
+      "order": 4,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/images/fa1_big.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/fa2_big.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/fa3_big.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/fa4_big.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/fa5_big.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_0.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_1.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_2.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_3.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_4.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_5.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_6.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_7.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_8.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/FASHION_9.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa1.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa2.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa3.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa4.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa5.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa6.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa7.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa8.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa9.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa10.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa11.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa12.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa13.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa14.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa15.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa16.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa17.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa18.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa19.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa20.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa21.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa22.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa23.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa24.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa25.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa26.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa27.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa28.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa29.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa30.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa31.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa32.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa33.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa34.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/fa35.jpg",
+          "alt": "Fashion photography by Anup Paul",
+          "width": 800,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "nude",
+      "title": "NUDE",
+      "description": "The human form as fine art — studies in light, line, and shadow.",
+      "order": 5,
+      "images": [
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/NUDE_1.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/NUDE_2.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/NUDE_3.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/NUDE_4.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/NUDE_5.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/images/new_update/creative_3.jpg",
+          "alt": "Creative fine art by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu1_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu2_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu3_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu4_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu5_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu6_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu7_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu8_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu9_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu10_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu11_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu12_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu13_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu14_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu15_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu16_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu17_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu18_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu19_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        },
+        {
+          "src": "https://anuppaulmfiap.com/updated/nu20_big.jpg",
+          "alt": "Fine art nude by Anup Paul",
+          "width": 800,
+          "height": 1067
+        }
+      ]
+    }
+  ],
+  "carousel": [
+    {
+      "src": "https://anuppaulmfiap.com/updated/por1.jpg",
+      "alt": "Portrait by Anup Paul, 1",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/images/new_update/FASHION_0.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/pe3_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por5.jpg",
+      "alt": "Portrait by Anup Paul, 5",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/images/new_update/FASHION_5.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/pe8_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por10.jpg",
+      "alt": "Portrait by Anup Paul, 10",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/fa1.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/pe13_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por15.jpg",
+      "alt": "Portrait by Anup Paul, 15",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/fa6.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/pe18_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por20.jpg",
+      "alt": "Portrait by Anup Paul, 20",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/fa11.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/pe23_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por25.jpg",
+      "alt": "Portrait by Anup Paul, 25",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/fa16.jpg",
+      "alt": "Fashion photography by Anup Paul",
+      "caption": "Fashion, Kolkata",
+      "categorySlug": "fashion"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/images/p1_big.jpg",
+      "alt": "People photography by Anup Paul",
+      "caption": "People of Kolkata",
+      "categorySlug": "people"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por30.jpg",
+      "alt": "Portrait by Anup Paul, 30",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    },
+    {
+      "src": "https://anuppaulmfiap.com/updated/por35.jpg",
+      "alt": "Portrait by Anup Paul, 35",
+      "caption": "Portraits, Kolkata",
+      "categorySlug": "portraits"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2008",
+      "title": "FIAP Gold Medal",
+      "location": "Hong Kong"
+    },
+    {
+      "year": "2008",
+      "title": "Best Portrait — FIAP Gold",
+      "location": "Macau"
+    },
+    {
+      "year": "2008",
+      "title": "PSA Gold Medal",
+      "location": "India"
+    },
+    {
+      "year": "2007",
+      "title": "1st Prize",
+      "location": "Poland"
+    },
+    {
+      "year": "1997",
+      "title": "EA Gold Trophy",
+      "location": "Hong Kong"
+    },
+    {
+      "year": "1996",
+      "title": "EFIAP Excellency",
+      "location": "International"
+    },
+    {
+      "year": "1992",
+      "title": "AFIAP",
+      "location": "International"
+    },
+    {
+      "year": "1997",
+      "title": "ARPS — Royal Photographic Society",
+      "location": "Great Britain"
+    },
+    {
+      "year": "2009",
+      "title": "MFIAP — Master of the Federation",
+      "location": "UNESCO / FIAP"
+    },
+    {
+      "year": "2005",
+      "title": "FIAP Silver Medal",
+      "location": "Spain"
+    },
+    {
+      "year": "2004",
+      "title": "FIAP Bronze Medal",
+      "location": "Austria"
+    },
+    {
+      "year": "2003",
+      "title": "PSA Gold Medal",
+      "location": "India"
+    },
+    {
+      "year": "2002",
+      "title": "FIAP Gold Medal",
+      "location": "Portugal"
+    },
+    {
+      "year": "2001",
+      "title": "FIAP Silver Medal",
+      "location": "Denmark"
+    },
+    {
+      "year": "2000",
+      "title": "PSA Gold Medal",
+      "location": "Pakistan"
+    },
+    {
+      "year": "1999",
+      "title": "FIAP Gold Medal",
+      "location": "Ukraine"
+    },
+    {
+      "year": "1998",
+      "title": "FIAP Silver Medal",
+      "location": "Romania"
+    },
+    {
+      "year": "1997",
+      "title": "FIAP Gold Medal",
+      "location": "China"
+    },
+    {
+      "year": "1996",
+      "title": "PSA Gold Medal",
+      "location": "Argentina"
+    },
+    {
+      "year": "1995",
+      "title": "FIAP Bronze Medal",
+      "location": "Italy"
+    },
+    {
+      "year": "1990",
+      "title": "FIAP Gold Medal",
+      "location": "Scotland"
+    },
+    {
+      "year": "1985",
+      "title": "National Award",
+      "location": "India"
+    }
+  ],
+  "credentials": [
+    {
+      "abbr": "MFIAP",
+      "full": "Master of the Federation Internationale de l'Art Photographique (UNESCO)",
+      "year": "2009"
+    },
+    {
+      "abbr": "EFIAP",
+      "full": "Excellence of the Federation Internationale de l'Art Photographique",
+      "year": "1996"
+    },
+    {
+      "abbr": "ARPS",
+      "full": "Associate of the Royal Photographic Society of Great Britain",
+      "year": "1997"
+    },
+    {
+      "abbr": "AFIAP",
+      "full": "Associate of the Federation Internationale de l'Art Photographique",
+      "year": "1992"
+    }
+  ],
+  "about": {
+    "name": "Anup Paul",
+    "credentialLine": "MFIAP · EFIAP · ARPS · AFIAP",
+    "bio": [
+      "Born in 1954, Anup Paul began his photographic journey in the early 1980s. An instinctive observer of the human condition, he brings to each image a sensitivity to nuance that transforms ordinary moments into enduring works of art.",
+      "Over four decades, his work has earned recognition at the highest levels of international photography — from FIAP and PSA Gold Medals to the distinguished title of Master of the Fédération Internationale de l’Art Photographique (MFIAP), conferred by UNESCO in 2009 in recognition of his portrait series.",
+      "His photographs have been exhibited across Ukraine, Romania, Macau, Spain, Hong Kong, Portugal, Austria, Pakistan, China, Denmark, Italy, Argentina, Scotland, and Poland. He works and lives in Kolkata, India."
+    ],
+    "portrait": {
+      "src": "https://anuppaulmfiap.com/images/anup_paul.JPG",
+      "alt": "Anup Paul, photographer, Kolkata"
+    },
+    "email": "anuppaulmfiap@gmail.com",
+    "phone": "+91 98311 19919",
+    "location": "KOLKATA, INDIA"
+  },
+  "settings": {
+    "footerCopyright": "© 2026 ANUP PAUL MFIAP",
+    "instagram": "https://instagram.com",
+    "linkedin": "https://linkedin.com",
+    "navWordmark": "ANUP PAUL",
+    "headerScripts": "",
+    "seoTitle": "Anup Paul — MFIAP, EFIAP, ARPS",
+    "seoDescription": "Portfolio of Anup Paul, MFIAP — award-winning artistic photographer based in Kolkata, India."
+  }
+}
