@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { revalidatePath } from 'next/cache'
 
 // On-demand ISR endpoint. The WordPress plugin (anup-portfolio-cms) POSTs here
-// on every content save: { secret, paths: ['/', '/work/portraits', ...] }.
+// on every content save: { secret, paths: ['/', '/work/the-figure', ...] }.
 // We re-render only the affected pages, so edits appear within seconds.
 export async function POST(req: Request) {
   const secret = process.env.REVALIDATE_SECRET

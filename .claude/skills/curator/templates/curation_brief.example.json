@@ -1,0 +1,19 @@
+{
+  "photographer_type": "fine art",
+  "target_audience": "collectors and curators",
+  "primary_axis": "mood",
+  "num_sections": 4,
+  "structure": "nested",
+  "intended_feeling": "contemplative",
+  "must_include": [],
+  "keep_together": [],
+  "exclude": [],
+
+  "_help": {
+    "photographer_type": "wedding | portrait | commercial | fine art | documentary | landscape | product | mixed",
+    "primary_axis": "project | genre | mood | narrative | chronological",
+    "structure": "flat (single focus) | nested (distinct niches)",
+    "must_include / exclude / keep_together": "use the image_ids from work/id_map.csv",
+    "defaults_if_omitted": "primary_axis=genre, num_sections=4, structure=flat, intended_feeling=balanced"
+  }
+}

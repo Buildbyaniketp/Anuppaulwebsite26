@@ -35,3 +35,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Curator skill transient data — large export bundles + raw image working pool.
+# Keep the skill definition (SKILL.md, scripts, templates); ignore the heavy scratch data.
+.claude/skills/curator/output*/
+.claude/skills/curator/work/
+.claude/skills/curator/incoming/

@@ -14,6 +14,12 @@ const nextConfig = {
         hostname: '*.local',
         pathname: '/wp-content/uploads/**',
       },
+      {
+        // Production headless WordPress CMS (hosted on CWP).
+        protocol: 'https',
+        hostname: 'cms.studiochitrarupa.net',
+        pathname: '/wp-content/uploads/**',
+      },
     ],
   },
 }

@@ -5,12 +5,12 @@ import { useEffect, useRef, useState } from 'react'
 import { LocalTime } from './LocalTime'
 
 const workLinks = [
-  { href: '/work/portraits', label: 'PORTRAITS' },
-  { href: '/work/people', label: 'PEOPLE' },
-  { href: '/work/nature', label: 'NATURE' },
-  { href: '/work/landscape', label: 'LANDSCAPE' },
-  { href: '/work/fashion', label: 'FASHION' },
-  { href: '/work/nude', label: 'NUDE' },
+  { href: '/work/the-figure', label: 'THE FIGURE' },
+  { href: '/work/figure-in-colour', label: 'FIGURE IN COLOUR' },
+  { href: '/work/dust-and-glacier', label: 'DUST & GLACIER' },
+  { href: '/work/caravan-and-river', label: 'CARAVAN & RIVER' },
+  { href: '/work/veil-and-shadow', label: 'VEIL & SHADOW' },
+  { href: '/work/adorned', label: 'ADORNED' },
 ]
 
 export function Nav() {
