@@ -35,7 +35,7 @@ const content = {
       'His photographs have been exhibited across Ukraine, Romania, Macau, Spain, Hong Kong, Portugal, Austria, Pakistan, China, Denmark, Italy, Argentina, Scotland, and Poland. He works and lives in Kolkata, India.',
     ],
     portrait: {
-      src: 'https://anuppaulmfiap.com/images/anup_paul.JPG',
+      src: '/images/anup-paul.jpg',
       alt: 'Anup Paul, photographer, Kolkata',
     },
     email: 'anuppaulmfiap@gmail.com',
