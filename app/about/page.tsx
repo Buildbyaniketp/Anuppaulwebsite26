@@ -18,7 +18,7 @@ export default function AboutPage() {
       {/* Portrait of the artist */}
       <div className="flex justify-center">
         <Image
-          src="https://anuppaulmfiap.com/images/anup_paul.JPG"
+          src="/images/anup-paul.jpg"
           alt="Anup Paul, photographer, Kolkata"
           width={276}
           height={355}
