@@ -190,6 +190,8 @@ Any parameters defaulted because they weren't supplied.
 
 Keep rationales short. The value is in the decisions, not in long prose. If the user wants the result wired into a website, the JSON metadata from Layer 1 plus this plan is enough to drive a layout directly.
 
+**Visual deliverable.** When this skill runs through the curator pipeline (see `CLAUDE.md`), the structured plan is rendered into a designed, viewable presentation — an HTML page (with a Download-PDF button) plus a PDF — so the photographer can *see* the grouping and sequence, not just read it. That page is built with the **frontend-design** skill (project root `SKILL.md`): commit to a distinctive, image-first aesthetic, never generic defaults. See `CLAUDE.md` §Step 6.
+
 ---
 
 ## Notes for Pipeline / Subagent Use
