@@ -56,6 +56,25 @@ To load it into Local:
 
 ---
 
+## 5. Point the save hook at the live site **[You]**
+
+For edits to refresh the deployed site, the plugin needs to know the Next.js
+revalidate endpoint and a shared secret. Set them either way:
+
+- **Easiest — wp-admin:** **Settings → Portfolio Revalidation**, then fill in:
+  - **Revalidate URL:** `https://anuppaulwebsite26.vercel.app/api/revalidate`
+  - **Shared secret:** the same random string set as `REVALIDATE_SECRET` in Vercel.
+- **Or in `wp-config.php`** (takes precedence; the admin fields then show read-only):
+  ```php
+  define( 'APC_REVALIDATE_URL', 'https://anuppaulwebsite26.vercel.app/api/revalidate' );
+  define( 'APC_REVALIDATE_SECRET', 'the-same-secret-as-vercel' );
+  ```
+
+Without this, edits still appear on the live site within an hour (the frontend's
+hourly safety-net revalidate); with it, within seconds.
+
+---
+
 ## Handy URLs (once the site is running)
 
 - Site / admin: `http://anup-portfolio.local/wp-admin`
