@@ -246,7 +246,7 @@ export function WorkView({ title, description, images, prev, next }: Props) {
 
       {/* ───────── Mobile: stacked, full-bleed images (non-interactive) ───────── */}
       <div className="md:hidden">
-        <div className="px-6 pt-24 pb-10">
+        <div className="px-6 pt-10 pb-10">
           <h1 className="font-ui uppercase text-3xl leading-none tracking-tight text-fg">
             {title}
           </h1>

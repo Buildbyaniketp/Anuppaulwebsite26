@@ -1,15 +1,7 @@
-'use client'
+import { HomeCarousel } from '@/components/HomeCarousel'
+import { getCarousel } from '@/lib/cms'
 
-import { Carousel } from '@/components/Carousel'
-import { carouselImages } from '@/lib/gallery-data'
-
-export default function HomePage() {
-  return (
-    <Carousel
-      images={carouselImages}
-      centerHref={(i) => `/work/${carouselImages[i].categorySlug}`}
-      caption={(i) => carouselImages[i].caption}
-      heightOffset={134}
-    />
-  )
+export default async function HomePage() {
+  const images = await getCarousel()
+  return <HomeCarousel images={images} />
 }
