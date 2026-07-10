@@ -180,7 +180,10 @@ export function Carousel({
       <ul
         style={{
           position: 'absolute',
-          width: 'clamp(240px, 34vh, 440px)',
+          // svh (not vh) so the box scales with the same viewport as the stage
+          // (100svh). On mobile vh > svh, which oversized the image and pushed it
+          // into the caption; svh keeps mobile proportions identical to desktop.
+          width: 'clamp(240px, 34svh, 440px)',
           aspectRatio: '800 / 1067',
           top: '46%',
           left: '50%',
@@ -251,7 +254,7 @@ export function Carousel({
           key={centerIdx}
           className="absolute left-1/2 font-ui text-[11px] md:text-[12px] tracking-widest text-fg text-center"
           style={{
-            bottom: 'clamp(36px, 7vh, 72px)',
+            bottom: 'clamp(36px, 7svh, 72px)',
             transform: 'translateX(-50%)',
             whiteSpace: 'nowrap',
             animation: 'caption-fade-in 0.6s ease-in-out',
