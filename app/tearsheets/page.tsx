@@ -5,7 +5,7 @@ export const metadata = {
 
 export default function TearsheetsPage() {
   return (
-    <section className="px-6 md:px-12 py-16 min-h-[60svh]">
+    <section className="px-6 md:px-12 pt-8 pb-16 min-h-[60svh]">
       <h1 className="font-ui text-[10px] tracking-widest text-fg/40 mb-16">
         TEARSHEETS
       </h1>
