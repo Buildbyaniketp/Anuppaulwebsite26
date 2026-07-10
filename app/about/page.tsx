@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { awards, credentials } from '@/lib/awards-data'
+import { AwardMark } from '@/components/AwardMark'
 
 export const metadata = {
   title: 'About — Anup Paul',
@@ -12,7 +13,7 @@ const sortedAwards = [...awards].sort((a, b) => Number(b.year) - Number(a.year))
 
 export default function AboutPage() {
   return (
-    <div className="reveal mx-auto max-w-5xl px-6 py-24 md:py-32 text-center">
+    <div className="reveal mx-auto max-w-5xl px-6 pt-10 pb-24 md:pt-14 md:pb-32 text-center">
       <p className="font-ui text-[10px] tracking-widest text-fg/40 mb-16">ABOUT</p>
 
       {/* Portrait of the artist */}
@@ -61,8 +62,9 @@ export default function AboutPage() {
         <p className="font-ui text-[10px] tracking-widest text-fg/40 mb-14">SELECTED AWARDS</p>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-12 max-w-4xl mx-auto">
           {sortedAwards.map((award, i) => (
-            <div key={i}>
-              <p className="font-display text-2xl md:text-3xl font-light text-fg/25 leading-none tabular-nums">
+            <div key={i} className="flex flex-col items-center">
+              <AwardMark title={award.title} />
+              <p className="font-display text-2xl md:text-3xl font-light text-fg/40 leading-none tabular-nums mt-3">
                 {award.year}
               </p>
               <p className="font-display text-base md:text-lg font-light text-fg leading-snug mt-3">
