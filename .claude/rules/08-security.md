@@ -15,7 +15,8 @@
 
 ## Third-Party Scripts
 
-- No analytics, tracking pixels, ad networks, or embedded social widgets/feeds. Period. (Static social *profile* links — plain `<a target="_blank">` with inline SVG, no third-party script — are allowed, e.g. the footer's Instagram/LinkedIn icons.)
+- No analytics, tracking pixels, ad networks, or embedded social widgets/feeds are **bundled in source or shipped by default**. Period. (Static social *profile* links — plain `<a target="_blank">` with inline SVG, no third-party script — are allowed, e.g. the footer's Instagram/LinkedIn icons.)
+- **One owner-controlled exception:** the CMS "Header scripts" field (Site Content → Scripts & SEO), injected at runtime via `components/HeaderScripts.tsx`, lets the *site owner* opt into their own analytics/verification tags (e.g. Google Analytics, Search Console). It is **empty by default** — the codebase itself contains no trackers, and none ship unless the owner deliberately enters a snippet in WordPress. Never hardcode an analytics/third-party script in source; the field is the only sanctioned path.
 - If a package is added, audit it first: check bundle size impact (`npm run build` output) and verify it has no runtime network calls to third parties.
 
 ## Never Rules

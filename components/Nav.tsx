@@ -4,7 +4,10 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { LocalTime } from './LocalTime'
 
-const workLinks = [
+type WorkLink = { href: string; label: string }
+
+// Fallback used only if the layout doesn't pass CMS-driven categories.
+const DEFAULT_WORK_LINKS: WorkLink[] = [
   { href: '/work/the-figure', label: 'THE FIGURE' },
   { href: '/work/figure-in-colour', label: 'FIGURE IN COLOUR' },
   { href: '/work/dust-and-glacier', label: 'DUST & GLACIER' },
@@ -13,7 +16,19 @@ const workLinks = [
   { href: '/work/adorned', label: 'ADORNED' },
 ]
 
-export function Nav() {
+interface NavProps {
+  /** Brand wordmark + contact email, from the CMS (Site Content → Footer & nav). */
+  wordmark?: string
+  email?: string
+  /** WORK sub-menu links, from the CMS categories (title + slug). */
+  workLinks?: WorkLink[]
+}
+
+export function Nav({
+  wordmark = 'ANUP PAUL',
+  email = 'anuppaulmfiap@gmail.com',
+  workLinks = DEFAULT_WORK_LINKS,
+}: NavProps = {}) {
   const [open, setOpen] = useState(false)
   const [workOpen, setWorkOpen] = useState(false)
   const [theme, setTheme] = useState<'light' | 'dark'>('light')
@@ -94,7 +109,7 @@ export function Nav() {
           onClick={() => setOpen(false)}
           className="font-ui font-black text-[19px] tracking-[0.02em] text-fg shrink-0"
         >
-          ANUP PAUL
+          {wordmark}
         </Link>
 
         <span className="hidden md:block">
@@ -122,10 +137,10 @@ export function Nav() {
         </div>
 
         <a
-          href="mailto:anuppaulmfiap@gmail.com"
+          href={`mailto:${email}`}
           className="hidden md:block font-ui font-normal text-[12px] tracking-widest text-fg/50 hover:text-fg transition-colors"
         >
-          anuppaulmfiap@gmail.com
+          {email}
         </a>
 
         <button
@@ -165,7 +180,7 @@ export function Nav() {
             onClick={close}
             className="font-ui font-black text-[19px] tracking-[0.02em] text-white shrink-0"
           >
-            ANUP PAUL
+            {wordmark}
           </Link>
 
           <span className="hidden md:block">
@@ -193,10 +208,10 @@ export function Nav() {
           </div>
 
           <a
-            href="mailto:anuppaulmfiap@gmail.com"
+            href={`mailto:${email}`}
             className="hidden md:block font-ui font-normal text-[12px] tracking-widest text-white/60 hover:text-white transition-colors"
           >
-            anuppaulmfiap@gmail.com
+            {email}
           </a>
 
           <button
