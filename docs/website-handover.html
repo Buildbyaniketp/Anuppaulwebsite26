@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anup Paul Photography — Website Management Handbook</title>
+<style>
+  @page { size: A4; margin: 17mm 15mm 16mm; }
+
+  :root{
+    --ink:#1b1a17;
+    --ink-soft:#4a4740;
+    --faint:#7a756c;
+    --line:#d8d3c8;
+    --paper:#fbfaf7;
+    --panel:#f3f1ea;
+    --panel-line:#e3ddd0;
+    --accent:#6b4f3a;      /* warm sepia, used sparingly */
+    --do:#e9f0e6; --do-line:#c4d8bb; --do-ink:#37502c;
+    --dev:#f4ece2; --dev-line:#e0cdb4; --dev-ink:#7a5326;
+    --tip:#eef0f4; --tip-line:#c9d0dd; --tip-ink:#38455e;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body{
+    margin:0; color:var(--ink); background:var(--paper);
+    font-family:"Helvetica Neue", Arial, sans-serif;
+    font-size:10.5pt; line-height:1.62; font-weight:400;
+  }
+  .serif{ font-family:Georgia,"Times New Roman",serif; }
+
+  h1,h2,h3,h4{ font-family:Georgia,"Times New Roman",serif; font-weight:400; color:var(--ink); }
+  h2{ font-size:19pt; line-height:1.2; margin:0 0 4pt; padding-top:2pt; }
+  h3{ font-size:13pt; margin:20pt 0 5pt; }
+  h4{ font-size:11pt; margin:14pt 0 3pt; font-family:"Helvetica Neue",Arial,sans-serif; font-weight:700; letter-spacing:.01em; }
+  p{ margin:0 0 8pt; }
+  a{ color:var(--accent); text-decoration:none; }
+  strong{ font-weight:700; color:var(--ink); }
+  small{ font-size:8.6pt; color:var(--faint); }
+
+  .eyebrow{ font-size:8pt; letter-spacing:.28em; text-transform:uppercase; color:var(--faint); font-weight:700; }
+
+  /* ---- Cover ---- */
+  .cover{ height:262mm; display:flex; flex-direction:column; justify-content:space-between; page-break-after:always; }
+  .cover-top{ padding-top:24mm; }
+  .wordmark{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:800; letter-spacing:.02em; font-size:15pt; }
+  .cover h1{ font-size:33pt; line-height:1.08; margin:14mm 0 6pt; max-width:150mm; }
+  .cover .sub{ font-size:12.5pt; color:var(--ink-soft); font-family:Georgia,serif; font-style:italic; }
+  .cover-rule{ height:1px; background:var(--line); margin:9mm 0; }
+  .cover-meta{ display:flex; gap:16mm; font-size:9pt; color:var(--faint); }
+  .cover-meta .k{ letter-spacing:.16em; text-transform:uppercase; font-weight:700; font-size:7.6pt; display:block; margin-bottom:2pt; color:var(--faint); }
+  .cover-meta .v{ color:var(--ink-soft); font-size:9.4pt; }
+  .cover-foot{ font-size:8.4pt; color:var(--faint); }
+
+  /* ---- Sections ---- */
+  section{ page-break-inside:auto; }
+  .sec-head{ border-top:2px solid var(--ink); padding-top:6pt; margin-top:6pt; margin-bottom:12pt; }
+  .sec-head .eyebrow{ display:block; margin-bottom:5pt; }
+  .break{ page-break-before:always; }
+
+  ul,ol{ margin:0 0 9pt; padding-left:16pt; }
+  li{ margin-bottom:4pt; }
+  li::marker{ color:var(--faint); }
+
+  /* ---- Callouts ---- */
+  .box{ border:1px solid var(--panel-line); background:var(--panel); border-radius:2px; padding:9pt 12pt; margin:10pt 0; page-break-inside:avoid; }
+  .box .lab{ font-size:7.8pt; letter-spacing:.18em; text-transform:uppercase; font-weight:700; margin-bottom:4pt; display:block; }
+  .box p:last-child{ margin-bottom:0; }
+  .box.do{ background:var(--do); border-color:var(--do-line); }
+  .box.do .lab{ color:var(--do-ink); }
+  .box.dev{ background:var(--dev); border-color:var(--dev-line); }
+  .box.dev .lab{ color:var(--dev-ink); }
+  .box.tip{ background:var(--tip); border-color:var(--tip-line); }
+  .box.tip .lab{ color:var(--tip-ink); }
+
+  /* ---- Tables ---- */
+  table{ width:100%; border-collapse:collapse; margin:8pt 0 12pt; font-size:9.2pt; page-break-inside:avoid; }
+  th,td{ text-align:left; vertical-align:top; padding:6pt 8pt; border-bottom:1px solid var(--line); }
+  thead th{ font-family:"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:7.8pt; letter-spacing:.1em; text-transform:uppercase; color:var(--faint); border-bottom:1.5px solid var(--ink); }
+  tbody tr:nth-child(even){ background:rgba(0,0,0,.018); }
+  td .big{ font-family:Georgia,serif; font-size:11pt; color:var(--ink); }
+  .nowrap{ white-space:nowrap; }
+  .yes{ color:var(--do-ink); font-weight:700; }
+  .no{ color:var(--dev-ink); font-weight:700; }
+
+  .cols{ display:flex; gap:14pt; }
+  .cols > div{ flex:1; }
+
+  .toc{ font-size:10pt; }
+  .toc div{ display:flex; justify-content:space-between; padding:5pt 0; border-bottom:1px dotted var(--line); }
+  .toc .n{ color:var(--faint); font-family:"Helvetica Neue",Arial,sans-serif; font-weight:700; margin-right:8pt; }
+  .toc .t{ flex:1; }
+
+  .diagram{ border:1px solid var(--panel-line); background:var(--panel); border-radius:3px; padding:14pt; margin:12pt 0; page-break-inside:avoid; text-align:center; }
+  .diagram .row{ display:flex; align-items:center; justify-content:center; gap:10pt; flex-wrap:wrap; }
+  .node{ background:var(--paper); border:1px solid var(--line); border-radius:3px; padding:8pt 12pt; font-size:9pt; min-width:44mm; }
+  .node .t{ font-weight:700; font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.4pt; margin-bottom:2pt; }
+  .node .d{ color:var(--faint); font-size:8.2pt; }
+  .arrow{ font-size:15pt; color:var(--accent); }
+
+  .footer-note{ margin-top:14pt; padding-top:8pt; border-top:1px solid var(--line); font-size:8.4pt; color:var(--faint); }
+  .kv{ font-size:9pt; }
+  .kv div{ padding:4pt 0; border-bottom:1px solid var(--line); display:flex; gap:10pt; }
+  .kv .k{ width:52mm; color:var(--faint); font-weight:700; font-size:8.4pt; letter-spacing:.04em; text-transform:uppercase; }
+  .kv .v{ flex:1; }
+  code{ font-family:"SF Mono",Menlo,Consolas,monospace; font-size:8.6pt; background:var(--panel); padding:1px 4px; border-radius:2px; color:var(--accent); }
+  .changelog{ font-size:8.8pt; color:var(--ink-soft); }
+</style>
+</head>
+<body>
+
+<!-- ============================ COVER ============================ -->
+<div class="cover">
+  <div class="cover-top">
+    <div class="wordmark">ANUP&nbsp;PAUL</div>
+    <div class="eyebrow" style="margin-top:3mm;">Website Management Handbook</div>
+    <h1 class="serif">Everything you need to run &amp; grow the website</h1>
+    <p class="sub">A plain-language guide for the person managing the site — content, images, upkeep, and getting found on Google.</p>
+    <div class="cover-rule"></div>
+    <div class="cover-meta">
+      <div><span class="k">Prepared for</span><span class="v">The website manager / client</span></div>
+      <div><span class="k">Subject</span><span class="v">anuppaul — fine-art photography portfolio</span></div>
+      <div><span class="k">Edition</span><span class="v">v2 · July 2026</span></div>
+    </div>
+  </div>
+  <div class="cover-foot">
+    This handbook explains how the website works and how to look after it — no coding required.
+    A short technical appendix at the end is included for your web developer.
+  </div>
+</div>
+
+<!-- ============================ TOC ============================ -->
+<section>
+  <div class="sec-head"><span class="eyebrow">Contents</span><h2 class="serif">What’s inside</h2></div>
+  <div class="toc">
+    <div><span class="t"><span class="n">1</span>How your website is set up</span><span class="n">03</span></div>
+    <div><span class="t"><span class="n">2</span>What you can manage yourself</span><span class="n">04</span></div>
+    <div><span class="t"><span class="n">3</span>Editing content in WordPress, step by step</span><span class="n">05</span></div>
+    <div><span class="t"><span class="n">4</span>Image guidelines — sizes &amp; resolution (in detail)</span><span class="n">08</span></div>
+    <div><span class="t"><span class="n">5</span>The About page &amp; other pages</span><span class="n">11</span></div>
+    <div><span class="t"><span class="n">6</span>Getting found on Google (SEO)</span><span class="n">12</span></div>
+    <div><span class="t"><span class="n">7</span>Upkeep, security &amp; backups</span><span class="n">14</span></div>
+    <div><span class="t"><span class="n">8</span>If something looks wrong</span><span class="n">15</span></div>
+    <div><span class="t"><span class="n">9</span>Appendix — for your developer</span><span class="n">16</span></div>
+  </div>
+
+  <div class="box tip">
+    <span class="lab">Read this first</span>
+    <p>This is a <strong>fast, custom-built website</strong>, not an ordinary WordPress theme. WordPress is used
+    behind the scenes as your <strong>control room</strong> for content; visitors see a separate, faster public
+    website that is connected to it. Section&nbsp;1 explains this in one page — it’s the key to understanding
+    everything else, including how SEO works here.</p>
+  </div>
+
+  <div class="box do">
+    <span class="lab">What’s new in this edition (v2)</span>
+    <p>The <strong>About page</strong>, the <strong>footer</strong>, the <strong>brand name &amp; contact details</strong>,
+    and the <strong>SEO title, description &amp; analytics</strong> fields are now <strong>connected to WordPress</strong> —
+    so you can edit them yourself without a developer. This handbook reflects that updated flow.</p>
+  </div>
+</section>
+
+<!-- ============================ 1. SETUP ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 1</span><h2 class="serif">How your website is set up</h2></div>
+
+  <p>Your website is made of <strong>two connected parts</strong>. Understanding this makes the rest simple.</p>
+
+  <div class="diagram">
+    <div class="row">
+      <div class="node">
+        <div class="t">1 · WordPress (the control room)</div>
+        <div class="d">Where you log in and edit content:<br>photos, text, captions, SEO.</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node">
+        <div class="t">2 · The public website</div>
+        <div class="d">What visitors actually see.<br>Fast, secure, always online.</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node">
+        <div class="t">Your visitors</div>
+        <div class="d">On phone, tablet<br>&amp; computer.</div>
+      </div>
+    </div>
+  </div>
+
+  <p>When you save a change in WordPress, it is sent automatically to the public website, which refreshes on its
+  own — usually within a minute. <strong>You never have to “publish” or copy anything across manually.</strong></p>
+
+  <h4>Why it’s built this way</h4>
+  <ul>
+    <li><strong>Speed &amp; polish.</strong> The public site is engineered so large photographs load quickly and the
+      gallery motion feels smooth on every device — better than a standard WordPress theme can offer.</li>
+    <li><strong>Security.</strong> Visitors never touch WordPress directly, so the usual WordPress attack surface is
+      hidden away.</li>
+    <li><strong>Reliability.</strong> Even if WordPress is briefly offline, the public website stays up.</li>
+  </ul>
+
+  <div class="box">
+    <span class="lab">The one thing to remember</span>
+    <p>WordPress is <strong>where you edit</strong>. The public website is <strong>what people see</strong>. They look
+    different from each other — that’s normal and correct. Don’t judge the finished site by how the WordPress screen looks.</p>
+  </div>
+</section>
+
+<!-- ============================ 2. WHAT YOU CAN MANAGE ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 2</span><h2 class="serif">What you can manage yourself</h2></div>
+
+  <p>Almost everything you’ll want to change day-to-day is now yours to edit in WordPress. A couple of structural
+  items remain part of the fixed design. Here is the current, honest picture.</p>
+
+  <table>
+    <thead>
+      <tr><th style="width:34%">Part of the site</th><th style="width:20%">Who edits it</th><th>What you can change</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="big">Work albums</span><br><small>the six galleries under “WORK”</small></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>Add / remove / reorder photographs, edit the album’s short description, set each image’s alt text &amp; caption, reorder the albums.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Homepage carousel</span><br><small>the sliding images on the front page</small></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>Choose the featured images, their captions, the order, and which album each one links to.</td>
+      </tr>
+      <tr>
+        <td><span class="big">About page</span><br><small>bio, portrait, awards, contact</small></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>Biography, portrait photo, name &amp; credential line, awards, professional credentials, and contact email / phone / location.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Footer, brand name &amp; contact</span></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>Footer copyright text, Instagram &amp; LinkedIn links, the “ANUP PAUL” wordmark, and the contact email (used across the site).</td>
+      </tr>
+      <tr>
+        <td><span class="big">SEO &amp; analytics</span><br><small>Google title/description, tracking code</small></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>The site’s Google title &amp; description, and a box to paste analytics/verification code (e.g. Google Analytics). See Section&nbsp;6.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Album names in the menu</span></td>
+        <td><span class="yes">You, in WordPress</span></td>
+        <td>The WORK sub-menu now follows your Work Categories — rename an album and the menu updates too. The three top labels (WORK / TEARSHEETS / ABOUT) remain fixed by design.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Tearsheets page &amp; overall layout</span></td>
+        <td><span class="no">Developer</span></td>
+        <td>The press-clippings page is a placeholder; the site’s structure and design are intentionally fixed.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="box tip">
+    <span class="lab">Rule of thumb</span>
+    <p><strong>Content is yours</strong> — photos, words, awards, contact details, SEO. <strong>The frame around it</strong>
+    — menu wording, page structure, visual design — stays consistent by design, and changes to it are quick developer edits.
+    That discipline is exactly what a fine-art portfolio needs.</p>
+  </div>
+</section>
+
+<!-- ============================ 3. EDITING STEP BY STEP ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 3</span><h2 class="serif">Editing content in WordPress, step by step</h2></div>
+
+  <h3>Logging in</h3>
+  <ul>
+    <li>Go to your WordPress admin address (your developer will give you the exact link — it looks like
+      <code>https://cms.yourdomain.com/wp-admin</code>).</li>
+    <li>Sign in with your username and password. Use a <strong>strong, unique password</strong> and turn on
+      two-step login if offered (see Section&nbsp;7).</li>
+  </ul>
+
+  <h3>Editing a Work album (add, remove, reorder photos)</h3>
+  <ol>
+    <li>In the left menu, open <strong>Work Categories</strong>.</li>
+    <li>Click the album you want to edit (e.g. <em>The Figure</em>).</li>
+    <li><strong>Description:</strong> edit the short paragraph that appears beside the gallery.</li>
+    <li><strong>Images:</strong> in the <em>Images</em> field, add photos from the Media Library (or upload new ones).
+      <strong>Drag the thumbnails to reorder</strong> — the order here is the order visitors see.</li>
+    <li>Click <strong>Update</strong> to save. The public site refreshes within about a minute.</li>
+  </ol>
+
+  <div class="box do">
+    <span class="lab">Always do this for every photo</span>
+    <p>When you add an image, open it in the <strong>Media Library</strong> and fill in its <strong>Alternative Text</strong>
+    (a short description of what’s in the picture, e.g. “Face half-hidden by a white veil”). This helps visually-impaired
+    visitors and helps the photo show up in Google Images. You can also add a <strong>Caption</strong> here.</p>
+  </div>
+
+  <h3>Reordering the albums</h3>
+  <p>Each album has an <strong>Order</strong> number (in the “Page Attributes” box). Lower numbers appear first. Change the
+  numbers to rearrange how the albums are listed.</p>
+
+  <h3>Editing the homepage carousel</h3>
+  <ol>
+    <li>Open <strong>Homepage Slides</strong> in the left menu.</li>
+    <li>Each slide has: an <strong>Image</strong>, an optional <strong>Caption</strong> (e.g. “THE FIGURE”), and a
+      <strong>“Links to album”</strong> field — the album slug the slide opens when clicked (e.g. <code>the-figure</code>).</li>
+    <li>Use the <strong>Order</strong> number to set the sequence. Add or delete slides as needed.</li>
+    <li><strong>Update</strong> to save.</li>
+  </ol>
+
+  <h3>Editing the About page</h3>
+  <p>The About page is now editable. Its parts live in two places:</p>
+  <ul>
+    <li><strong>Site Content</strong> (left menu) → for the <strong>biography</strong>, <strong>portrait photo</strong>,
+      <strong>name &amp; credential line</strong>, and <strong>contact</strong> email / phone / location.
+      Leave a blank line between biography paragraphs.</li>
+    <li><strong>Awards</strong> and <strong>Credentials</strong> (left menu) → each award (year, title, location) and each
+      credential (abbreviation, full name, year) is its own entry. Use the <strong>Order</strong> number to arrange them.</li>
+  </ul>
+
+  <h3>Editing footer, brand name, SEO &amp; analytics</h3>
+  <p>Open <strong>Site Content</strong> in the left menu. You’ll find grouped fields:</p>
+  <ul>
+    <li><strong>Footer &amp; nav:</strong> footer copyright text, Instagram &amp; LinkedIn URLs, and the “ANUP PAUL” wordmark.</li>
+    <li><strong>Scripts &amp; SEO:</strong> the <strong>SEO title</strong> &amp; <strong>SEO description</strong> (what Google shows),
+      and <strong>Header scripts</strong> (a safe box for analytics/verification code). See Section&nbsp;6 for how to use these well.</li>
+  </ul>
+
+  <div class="box tip">
+    <span class="lab">Album “slugs” (the web addresses)</span>
+    <p>Each album has a short web-address name called a <em>slug</em>: <code>the-figure</code>, <code>figure-in-colour</code>,
+    <code>dust-and-glacier</code>, <code>caravan-and-river</code>, <code>veil-and-shadow</code>, <code>adorned</code>. Use these in
+    the carousel’s “Links to album” field. Avoid renaming a slug once the site is live, as it changes that album’s web address.</p>
+  </div>
+</section>
+
+<!-- ============================ 4. IMAGE GUIDELINES ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 4</span><h2 class="serif">Image guidelines — sizes &amp; resolution</h2></div>
+
+  <p>This is the most important section for keeping the site looking sharp and loading fast. Because these are
+  photographs, getting the sizes right matters. Below, the recommendations are broken down <strong>by page, by image
+  orientation (vertical vs horizontal), and by device</strong>.</p>
+
+  <div class="box tip">
+    <span class="lab">Three rules that cover 90% of it</span>
+    <p><strong>1.</strong> Save as <strong>sRGB JPEG</strong> (quality ~80) or <strong>WebP</strong>.&nbsp;
+    <strong>2.</strong> Resize <em>before</em> uploading — never upload the full 6000-pixel camera file.&nbsp;
+    <strong>3.</strong> Keep each file <strong>under ~500&nbsp;KB</strong>. Big files slow the site and hurt Google ranking.</p>
+  </div>
+
+  <h3>First, a note on “resolution” and DPI</h3>
+  <p>For a website, <strong>DPI / “300 DPI” does not matter</strong> — that’s a print concept. On screen, only the
+  <strong>pixel dimensions</strong> matter (e.g. 1500 × 2000 pixels). A photo exported at “72 DPI” and one at “300 DPI”
+  look identical online if their pixel dimensions are the same. So ignore DPI; focus on the pixel sizes below.</p>
+
+  <h3>Why different pages need different sizes</h3>
+  <p>Screens vary hugely — and modern phones and laptops are “Retina” (they pack 2–3 real pixels into each dot). To look
+  crisp, an image needs enough pixels for the <em>largest</em> and <em>sharpest</em> screen it will appear on. The numbers
+  below are chosen to stay sharp on the best screens <strong>without</strong> making files heavy.</p>
+
+  <!-- 4a Homepage carousel -->
+  <h3>A · Homepage carousel</h3>
+  <p>The carousel shows one large image in the centre with neighbours peeking in on either side. Importantly, the
+  carousel frame is a <strong>tall “portrait” shape (3:4)</strong>, and images are <strong>cropped to fit it</strong> —
+  so portrait photos work best, and any photo is trimmed to that tall shape.</p>
+
+  <table>
+    <thead><tr><th>Setting</th><th>Recommendation</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Orientation</td><td class="nowrap"><strong>Portrait (vertical)</strong></td><td>Landscape photos get cropped to a narrow tall slice — avoid them here.</td></tr>
+      <tr><td>Shape (aspect ratio)</td><td class="nowrap"><strong>3 : 4</strong></td><td>Width : height. E.g. 1200 wide × 1600 tall.</td></tr>
+      <tr><td>Ideal pixel size</td><td class="nowrap"><span class="big">1200 × 1600 px</span></td><td>Sharp on all phones, tablets &amp; laptops.</td></tr>
+      <tr><td>Also fine</td><td class="nowrap">1080 × 1440 → 1500 × 2000</td><td>Bigger only if the file stays under ~450 KB.</td></tr>
+      <tr><td>Cropping</td><td>Keep the subject <strong>in the upper two-thirds</strong></td><td>The crop trims from the <em>bottom</em> first.</td></tr>
+      <tr><td>File size</td><td class="nowrap">Under ~400 KB</td><td>These load first, so keep them light.</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 4b Work album pages -->
+  <h3>B · Work album pages (the galleries under “WORK”)</h3>
+  <p>On album pages the <strong>whole photograph is shown — nothing is cropped</strong>. On a computer the images line
+  up in a row and fill the screen’s <strong>height</strong>; on a phone they stack and fill the screen’s
+  <strong>width</strong>. Because nothing is cropped, <strong>any orientation is welcome</strong> and you can freely mix
+  vertical and horizontal photos in the same album — they’ll sit side by side.</p>
+
+  <table>
+    <thead><tr><th style="width:22%">Orientation</th><th style="width:26%">Ideal pixel size</th><th style="width:16%">Shape</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="big">Vertical</span><br><small>portrait</small></td>
+        <td class="nowrap"><strong>1500 × 2000 px</strong></td><td>3 : 4</td>
+        <td>Tall side ≈ 2000 px. On desktop these fill the height and look largest — your strongest format here.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Horizontal</span><br><small>landscape</small></td>
+        <td class="nowrap"><strong>2400 × 1600 px</strong></td><td>3 : 2</td>
+        <td>Long side ≈ 2400 px. Shown full-height, so a landscape becomes wide — that’s expected.</td>
+      </tr>
+      <tr>
+        <td><span class="big">Square</span></td>
+        <td class="nowrap"><strong>2000 × 2000 px</strong></td><td>1 : 1</td>
+        <td>Sits comfortably between the two.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="box">
+    <span class="lab">Simple rule for album images</span>
+    <p>Make the <strong>longest side 2000–2400 pixels</strong>, sRGB, under ~500 KB. That single rule keeps every
+    album photo crisp on phones, tablets and large computer screens.</p>
+  </div>
+
+  <h4>How this maps to each device</h4>
+  <table>
+    <thead><tr><th style="width:20%">Device</th><th style="width:40%">How images are shown</th><th>Why the sizes above work</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Mobile</strong></td><td>Full screen <em>width</em>; photos stacked, scroll down.</td><td>Phone screens are ~400 px wide but Retina ×3 ≈ 1200 px — covered easily.</td></tr>
+      <tr><td><strong>Tablet</strong></td><td>Similar to desktop or a tall single column.</td><td>Comfortably within the recommended sizes.</td></tr>
+      <tr><td><strong>Desktop / laptop</strong></td><td>A row of full-height images you scroll sideways.</td><td>Tall screens Retina ×2 ≈ up to 2000 px tall — matched by the “2000 px tall” guidance.</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 4c About + general -->
+  <h3>C · About-page portrait &amp; other images</h3>
+  <table>
+    <thead><tr><th>Image</th><th>Ideal size</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Artist portrait (About)</td><td class="nowrap"><strong>800 × 1000 px</strong> (4:5)</td><td>Shown small and in black &amp; white automatically. Under ~200 KB.</td></tr>
+      <tr><td>Social preview image<br><small>(for links shared on WhatsApp/Facebook)</small></td><td class="nowrap"><strong>1200 × 630 px</strong> (1.91:1)</td><td>Optional; ask your developer to set a default. Improves how shared links look.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Every image, every time — the checklist</h3>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><strong>Colour:</strong> export as <strong>sRGB</strong> (not Adobe RGB / ProPhoto — colours look dull or off otherwise).</li>
+        <li><strong>Format:</strong> JPEG quality 80–85, or WebP.</li>
+        <li><strong>Resize first:</strong> to the pixel sizes above, before uploading.</li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><strong>File size:</strong> under ~500 KB (carousel under ~400 KB).</li>
+        <li><strong>Filename:</strong> lowercase, hyphens, descriptive — e.g. <code>veil-portrait-kolkata.jpg</code>.</li>
+        <li><strong>Alt text:</strong> fill it in the Media Library (see Section 3).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 5. OTHER PAGES ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 5</span><h2 class="serif">The About page &amp; other pages</h2></div>
+
+  <h3>About page</h3>
+  <p>The About page is centred and editorial: the artist’s black-and-white portrait, name, credential line
+  (MFIAP · EFIAP · ARPS · AFIAP), a short biography, an awards list (newest first), professional credentials, and contact
+  details. <strong>All of this is now editable</strong> — see “Editing the About page” in Section&nbsp;3:</p>
+  <ul>
+    <li>Biography paragraphs and the portrait photo — under <em>Site Content</em>.</li>
+    <li>Awards (year, title, location) and credentials — under <em>Awards</em> / <em>Credentials</em>.</li>
+    <li>Contact email, phone and location — under <em>Site Content</em>.</li>
+  </ul>
+
+  <h3>Tearsheets page</h3>
+  <p>This page is reserved for press clippings / published features and is currently a <strong>placeholder</strong>.
+  When you have material to show, your developer can turn it on and, if useful, make it editable in WordPress too.</p>
+
+  <h3>Navigation &amp; overall design</h3>
+  <p>The <strong>album names in the WORK menu now follow your Work Categories</strong> — rename an album in WordPress and
+  the menu updates too. The three top labels (WORK / TEARSHEETS / ABOUT) and the site’s overall layout remain part of the
+  fixed design, for a consistent gallery-like feel. (The <em>brand wordmark</em> and <em>footer</em> you can also edit
+  yourself — Section 3.)</p>
+</section>
+
+<!-- ============================ 6. SEO ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 6</span><h2 class="serif">Getting found on Google (SEO)</h2></div>
+
+  <p>SEO (Search Engine Optimisation) is how you help Google understand and rank the site. The good news: the tools you
+  need are now built in and editable — no plugin required.</p>
+
+  <h3>How SEO works on this site</h3>
+  <p>The site’s Google <strong>title</strong> and <strong>description</strong>, plus an <strong>analytics/verification</strong>
+  box, are managed in WordPress under <strong>Site Content → Scripts &amp; SEO</strong>. What you type there is applied to the
+  public website automatically. This is simpler and more reliable than a plugin for a site built this way.</p>
+
+  <div class="box dev">
+    <span class="lab">About SEO plugins (Yoast / Rank Math)</span>
+    <p>You <strong>don’t need one</strong>, and installing one is <strong>not recommended</strong> here. Those plugins are built
+    to control a normal WordPress theme’s pages — but your visitors see the separate custom website, so a plugin wouldn’t
+    control what Google actually sees. Use the built-in <em>Scripts &amp; SEO</em> fields instead.</p>
+  </div>
+
+  <h3>Your SEO checklist (in priority order)</h3>
+  <table>
+    <thead><tr><th style="width:6%">#</th><th style="width:32%">Action</th><th>Why it matters / who does it</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><strong>Alt text on every photo</strong></td><td><span class="yes">You.</span> The single biggest lever for a photo site — drives Google Images traffic. Do it in the Media Library.</td></tr>
+      <tr><td>2</td><td><strong>SEO title &amp; description</strong></td><td><span class="yes">You.</span> In <em>Scripts &amp; SEO</em>. Include natural phrases people search, e.g. “fine-art nude photography, Kolkata”.</td></tr>
+      <tr><td>3</td><td><strong>Rich album descriptions</strong></td><td><span class="yes">You.</span> A few honest sentences per album give Google real text to read.</td></tr>
+      <tr><td>4</td><td><strong>Google Analytics 4</strong></td><td><span class="yes">You.</span> Paste the GA4 snippet into the <em>Header scripts</em> box to see who visits (optional — see note below).</td></tr>
+      <tr><td>5</td><td><strong>Google Search Console</strong></td><td>Verify the site (paste the verification tag in <em>Header scripts</em>) and submit the sitemap at <code>/sitemap.xml</code> — it already exists and updates itself.</td></tr>
+      <tr><td>6</td><td><strong>Sitemap &amp; robots</strong> — <span class="yes">done</span></td><td>The site auto-generates <code>/sitemap.xml</code> and <code>/robots.txt</code>, listing every album. Nothing to do — just submit the sitemap in step 5.</td></tr>
+      <tr><td>7</td><td><strong>Fast, light images</strong></td><td><span class="yes">You.</span> Page speed is a ranking factor — follow Section 4’s file-size limits.</td></tr>
+      <tr><td>8</td><td><strong>Social preview image</strong></td><td><span class="no">Developer.</span> Makes shared links look professional (see Section 4C).</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box tip">
+    <span class="lab">Using the “Header scripts” box safely</span>
+    <p>This box injects code into every page, so only paste snippets from sources you trust — typically <strong>Google
+    Analytics</strong> or a <strong>Search Console verification</strong> tag. The site ships with <strong>no tracking by
+    default</strong>; whatever you add here is your choice. If unsure, ask your developer to paste it the first time.</p>
+  </div>
+
+  <div class="box tip">
+    <span class="lab">Realistic expectations</span>
+    <p>SEO is a slow build, not a switch. A focused, well-photographed niche site (fine-art photography, Kolkata) ranks
+    best by doing the basics consistently: clear titles, honest descriptions, great alt text, fast images, and steadily
+    adding strong work. Avoid “SEO packages” that promise instant #1 rankings.</p>
+  </div>
+</section>
+
+<!-- ============================ 7. UPKEEP ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 7</span><h2 class="serif">Upkeep, security &amp; backups</h2></div>
+
+  <p>Low effort, high safety. A photography portfolio doesn’t change often, so a light monthly routine is plenty.</p>
+
+  <h3>Backups — your safety net (most important)</h3>
+  <ul>
+    <li>Make sure <strong>automatic backups</strong> are switched on — either through your hosting company or a plugin
+      such as <strong>UpdraftPlus</strong>.</li>
+    <li>Aim for <strong>weekly</strong> backups, and always <strong>back up before</strong> making bigger changes or updates.</li>
+    <li>Keep at least one backup copy <strong>off the server</strong> (e.g. Google Drive / Dropbox).</li>
+  </ul>
+
+  <h3>Keeping things updated</h3>
+  <ul>
+    <li>WordPress will occasionally show updates for <strong>WordPress itself</strong>, the <strong>Pods</strong> plugin,
+      and your custom <strong>“Anup Portfolio CMS”</strong> plugin.</li>
+    <li><strong>Back up first</strong>, then update — ideally at a quiet time of day. After updating, open the site and
+      click through a couple of albums to confirm all is well.</li>
+  </ul>
+
+  <h3>Security basics</h3>
+  <ul>
+    <li>Use <strong>strong, unique passwords</strong>; enable <strong>two-step (2FA) login</strong> if available.</li>
+    <li>Keep the number of admin users small; remove logins that are no longer needed.</li>
+    <li>Make sure the WordPress address uses <strong>https</strong> (the padlock).</li>
+    <li>A light security plugin (e.g. <strong>Wordfence</strong>) is optional and fine.</li>
+  </ul>
+
+  <h3>Media Library housekeeping</h3>
+  <ul>
+    <li>Resize photos <em>before</em> uploading (Section 4) so the library stays lean.</li>
+    <li>Don’t delete an image that’s still used in an album or the carousel — it will leave a gap on the site.</li>
+    <li>Give files tidy, descriptive names and fill in alt text as you go.</li>
+  </ul>
+
+  <div class="box do">
+    <span class="lab">A simple monthly rhythm</span>
+    <p>Once a month: confirm a recent <strong>backup</strong> exists → apply any <strong>updates</strong> (after backing up)
+    → glance at <strong>Analytics / Search Console</strong> → add or refresh a little <strong>content</strong>. Fifteen
+    minutes keeps everything healthy.</p>
+  </div>
+</section>
+
+<!-- ============================ 8. TROUBLESHOOTING ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 8</span><h2 class="serif">If something looks wrong</h2></div>
+
+  <table>
+    <thead><tr><th style="width:42%">What you’re seeing</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>“I edited something in WordPress but the live site hasn’t changed.”</strong></td>
+        <td>First, wait a minute and refresh. If it still hasn’t changed, it’s usually the <em>connection setting</em>
+          between WordPress and the public site (not your edit). Confirm you edited a part that’s yours to change
+          (Section 2) — menu wording, for example, is developer-only. If it should be live, contact your developer and
+          mention “the site may need re-deploying / the API URL setting.”</td>
+      </tr>
+      <tr>
+        <td><strong>A photo looks blurry or stretched.</strong></td>
+        <td>It was probably uploaded too small, or in the wrong shape for that spot. Re-export it to the sizes in Section 4
+          and re-upload.</td>
+      </tr>
+      <tr>
+        <td><strong>A photo is cropped oddly on the homepage.</strong></td>
+        <td>The carousel crops to a tall 3:4 shape from the bottom. Use a portrait image with the subject in the upper part
+          (Section 4A).</td>
+      </tr>
+      <tr>
+        <td><strong>I pasted analytics code but see errors / nothing.</strong></td>
+        <td>Double-check you pasted the full snippet exactly as Google gave it. If a page looks broken, remove the code from
+          <em>Header scripts</em>, save, and ask your developer to add it.</td>
+      </tr>
+      <tr>
+        <td><strong>The site feels slow.</strong></td>
+        <td>Usually oversized images. Check recent uploads are under ~500 KB and resized (Section 4).</td>
+      </tr>
+      <tr>
+        <td><strong>Colours look dull or off compared to my export.</strong></td>
+        <td>Re-export in the <strong>sRGB</strong> colour profile.</td>
+      </tr>
+      <tr>
+        <td><strong>I can’t log in.</strong></td>
+        <td>Use the “forgot password” link on the WordPress login page. If that fails, your developer or host can reset access.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="box tip">
+    <span class="lab">When contacting your developer</span>
+    <p>Include: what you changed, where (which album/page), when, and a screenshot. That turns most issues into a quick fix.</p>
+  </div>
+</section>
+
+<!-- ============================ 9. APPENDIX ============================ -->
+<section class="break">
+  <div class="sec-head"><span class="eyebrow">Section 9 · Technical appendix</span><h2 class="serif">For your developer</h2></div>
+  <p><small>This page is intentionally more technical. A non-technical manager can skip it and hand it to whoever maintains the code.</small></p>
+
+  <h3>Architecture</h3>
+  <div class="kv">
+    <div><span class="k">Frontend</span><span class="v">Next.js 14 (App Router), deployed on Vercel, builds from <code>main</code>. Static-first (SSG) with on-demand revalidation.</span></div>
+    <div><span class="k">CMS</span><span class="v">Headless WordPress + Pods, custom plugin <code>anup-portfolio-cms</code>. REST namespace <code>/wp-json/anup/v1</code>.</span></div>
+    <div><span class="k">Data layer</span><span class="v"><code>lib/cms.ts</code> reads the REST API server-side; falls back to bundled static data (<code>lib/gallery-data.ts</code>, <code>lib/awards-data.ts</code>) if the API is unset/unreachable — the site always renders.</span></div>
+    <div><span class="k">Images</span><span class="v">Local placeholders in <code>/public/images/&lt;slug&gt;/</code> today; production hi-res served from the WordPress media library once populated.</span></div>
+  </div>
+
+  <h3>REST endpoints &amp; wiring status</h3>
+  <div class="kv">
+    <div><span class="k">/categories, /category</span><span class="v">Work Categories → <span class="yes">wired</span> to <code>/work/[slug]</code>.</span></div>
+    <div><span class="k">/home</span><span class="v">Homepage Slides → <span class="yes">wired</span> to <code>app/page.tsx</code> via <code>getCarousel()</code>.</span></div>
+    <div><span class="k">/about</span><span class="v"><span class="yes">wired</span> — <code>app/about/page.tsx</code> is an async Server Component reading <code>getAbout()</code>.</span></div>
+    <div><span class="k">/settings</span><span class="v"><span class="yes">wired</span> — <code>app/layout.tsx</code> reads <code>getSettings()</code>: <code>seo</code> → root <code>generateMetadata</code>; <code>footer</code>/<code>nav</code> → <code>Footer.tsx</code>/<code>Nav.tsx</code> props; <code>headerScripts</code> → <code>components/HeaderScripts.tsx</code> (client injector, re-creates &lt;script&gt; nodes so they execute; empty by default).</span></div>
+  </div>
+
+  <h3>Status of earlier follow-ups</h3>
+  <ul>
+    <li><strong>Nav album labels</strong> — <span class="yes">done.</span> <code>Nav.tsx</code> takes a <code>workLinks</code>
+      prop; <code>layout.tsx</code> feeds it from <code>getCategories()</code>. Only the three top labels
+      (WORK/TEARSHEETS/ABOUT) remain hardcoded.</li>
+    <li><strong>Sitemap &amp; robots</strong> — <span class="yes">done.</span> <code>app/sitemap.ts</code> +
+      <code>app/robots.ts</code> (album routes from the CMS). Set <code>NEXT_PUBLIC_SITE_URL</code> to the canonical domain.</li>
+    <li><strong>Open Graph / social image</strong> — <span class="yes">done</span> (default). A representative image is set;
+      swap in a dedicated 1200×630 export when available.</li>
+    <li><strong>Per-field CMS fallback</strong> — <span class="yes">done.</span> <code>getAbout()</code>/<code>getSettings()</code>
+      merge WordPress values over the static defaults field-by-field, so an empty WP field never blanks the live site.</li>
+    <li><strong>Header scripts &amp; project policy</strong> — <code>.claude/rules/08-security.md</code> now records a narrow
+      owner-controlled exception: <code>HeaderScripts</code> ships nothing by default and only runs owner-entered snippets.</li>
+  </ul>
+
+  <h3>Config required for CMS edits to appear</h3>
+  <div class="kv">
+    <div><span class="k">Vercel env</span><span class="v"><code>WORDPRESS_API_URL=https://&lt;cms-host&gt;/wp-json/anup/v1</code>, <code>REVALIDATE_SECRET=&lt;random&gt;</code>, and <code>NEXT_PUBLIC_SITE_URL=https://&lt;canonical-domain&gt;</code> (Production + Preview), then redeploy. If <code>WORDPRESS_API_URL</code> is unset, the static fallback is served for everything.</span></div>
+    <div><span class="k">wp-config.php</span><span class="v"><code>APC_REVALIDATE_URL=https://&lt;frontend&gt;/api/revalidate</code> + <code>APC_REVALIDATE_SECRET=&lt;same&gt;</code> for instant on-demand ISR. Without it, edits still appear within 1&nbsp;hour (safety-net revalidate).</span></div>
+    <div><span class="k">next.config</span><span class="v"><code>images.remotePatterns</code> must allow the WordPress media host.</span></div>
+  </div>
+
+  <h3>Rendering facts behind the image guidance</h3>
+  <div class="kv">
+    <div><span class="k">Carousel</span><span class="v"><code>object-fit: cover</code>, box <code>aspect-ratio 800/1067</code> (3:4), <code>object-position: center top</code> → crops portrait, top-anchored. Center image scaled ×1.45. <code>sizes="(max-width:768px) 86vw, 44vw"</code>.</span></div>
+    <div><span class="k">Work strip (desktop)</span><span class="v"><code>h-full w-auto</code>, uncropped, height-bound; <code>sizes="60vh"</code>.</span></div>
+    <div><span class="k">Work (mobile)</span><span class="v"><code>w-full h-auto</code>, uncropped, full-bleed; <code>sizes="100vw"</code>.</span></div>
+    <div><span class="k">Per-image alt/caption</span><span class="v">Pulled from the Media item (<code>_wp_attachment_image_alt</code> + excerpt/caption).</span></div>
+  </div>
+
+  <div class="footer-note">
+    <p class="changelog"><strong>v2 (July 2026):</strong> About page, footer, brand/contact, and SEO/analytics fields wired
+    from the CMS (<code>getAbout()</code> / <code>getSettings()</code>); nav album labels follow CMS categories;
+    <code>sitemap.xml</code>/<code>robots.txt</code> + default Open Graph image added; per-field CMS fallback merge so empty
+    WordPress fields never blank the live site. <strong>v1:</strong> initial handover (Work albums + homepage carousel CMS-backed).</p>
+    Anup Paul Photography — Website Management Handbook · v2, July 2026. Technical details reflect the codebase at the time
+    of writing and may evolve; confirm against the live repository.
+  </div>
+</section>
+
+</body>
+</html>

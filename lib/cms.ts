@@ -63,16 +63,50 @@ export async function getCarousel(): Promise<CarouselImage[]> {
   return staticCarousel
 }
 
+// Use a CMS string only when it's actually filled in; otherwise the fallback.
+// This keeps the cut-over progressive: an owner can populate one field at a time
+// without the still-empty fields blanking out the live site.
+const pick = (value: string | undefined, fallback: string): string =>
+  value && value.trim() ? value : fallback
+
 export async function getAbout(): Promise<AboutContent> {
-  const data = await api<AboutContent>('/about')
-  if (data && data.bio?.length) return data
-  return FALLBACK_ABOUT
+  const data = await api<Partial<AboutContent>>('/about')
+  if (!data) return FALLBACK_ABOUT
+  return {
+    name: pick(data.name, FALLBACK_ABOUT.name),
+    credentialLine: pick(data.credentialLine, FALLBACK_ABOUT.credentialLine),
+    bio: data.bio?.length ? data.bio : FALLBACK_ABOUT.bio,
+    portrait: data.portrait ?? FALLBACK_ABOUT.portrait,
+    email: pick(data.email, FALLBACK_ABOUT.email),
+    phone: pick(data.phone, FALLBACK_ABOUT.phone),
+    location: pick(data.location, FALLBACK_ABOUT.location),
+    awards: data.awards?.length ? data.awards : FALLBACK_ABOUT.awards,
+    credentials: data.credentials?.length ? data.credentials : FALLBACK_ABOUT.credentials,
+  }
 }
 
 export async function getSettings(): Promise<SiteSettings> {
-  const data = await api<SiteSettings>('/settings')
-  if (data && data.footer) return data
-  return FALLBACK_SETTINGS
+  const data = await api<Partial<SiteSettings>>('/settings')
+  if (!data) return FALLBACK_SETTINGS
+  const fb = FALLBACK_SETTINGS
+  return {
+    footer: {
+      copyright: pick(data.footer?.copyright, fb.footer.copyright),
+      instagram: pick(data.footer?.instagram, fb.footer.instagram),
+      linkedin: pick(data.footer?.linkedin, fb.footer.linkedin),
+      email: pick(data.footer?.email, fb.footer.email),
+    },
+    nav: {
+      wordmark: pick(data.nav?.wordmark, fb.nav.wordmark),
+      email: pick(data.nav?.email, fb.nav.email),
+    },
+    // Empty is intentional here — no scripts is the default, not a missing value.
+    headerScripts: data.headerScripts ?? fb.headerScripts,
+    seo: {
+      title: pick(data.seo?.title, fb.seo.title),
+      description: pick(data.seo?.description, fb.seo.description),
+    },
+  }
 }
 
 // ── Static fallbacks (mirror the current hard-coded content) ──────────────────
