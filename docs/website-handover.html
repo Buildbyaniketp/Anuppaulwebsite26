@@ -120,7 +120,7 @@
     <div class="cover-meta">
       <div><span class="k">Prepared for</span><span class="v">The website manager / client</span></div>
       <div><span class="k">Subject</span><span class="v">anuppaul — fine-art photography portfolio</span></div>
-      <div><span class="k">Edition</span><span class="v">v2 · July 2026</span></div>
+      <div><span class="k">Edition</span><span class="v">Final · July 2026</span></div>
     </div>
   </div>
   <div class="cover-foot">
@@ -153,10 +153,17 @@
   </div>
 
   <div class="box do">
-    <span class="lab">What’s new in this edition (v2)</span>
-    <p>The <strong>About page</strong>, the <strong>footer</strong>, the <strong>brand name &amp; contact details</strong>,
-    and the <strong>SEO title, description &amp; analytics</strong> fields are now <strong>connected to WordPress</strong> —
-    so you can edit them yourself without a developer. This handbook reflects that updated flow.</p>
+    <span class="lab">Status — everything is live</span>
+    <p>The site is deployed and running. All content areas — <strong>Work albums</strong>, the <strong>homepage carousel</strong>,
+    the <strong>About page</strong>, the <strong>footer</strong>, the <strong>brand name &amp; contact details</strong>, and the
+    <strong>SEO title, description &amp; analytics</strong> — are <strong>connected to WordPress</strong>, so you can edit them
+    yourself without a developer. This is the final handbook reflecting that flow.</p>
+  </div>
+
+  <div class="box">
+    <span class="lab">Your website addresses (keep these safe)</span>
+    <p><strong>Public site (what visitors see):</strong> <code>https://www.anuppaulmfiap.com</code><br>
+    <strong>WordPress control room (where you log in to edit):</strong> <code>https://cms.studiochitrarupa.net/wp-admin</code></p>
   </div>
 </section>
 
@@ -269,7 +276,7 @@
   <h3>Logging in</h3>
   <ul>
     <li>Go to your WordPress admin address (your developer will give you the exact link — it looks like
-      <code>https://cms.yourdomain.com/wp-admin</code>).</li>
+      <code>https://cms.studiochitrarupa.net/wp-admin</code>).</li>
     <li>Sign in with your username and password. Use a <strong>strong, unique password</strong> and turn on
       two-step login if offered (see Section&nbsp;7).</li>
   </ul>
@@ -653,8 +660,9 @@
 
   <h3>Config required for CMS edits to appear</h3>
   <div class="kv">
-    <div><span class="k">Vercel env</span><span class="v"><code>WORDPRESS_API_URL=https://&lt;cms-host&gt;/wp-json/anup/v1</code>, <code>REVALIDATE_SECRET=&lt;random&gt;</code>, and <code>NEXT_PUBLIC_SITE_URL=https://&lt;canonical-domain&gt;</code> (Production + Preview), then redeploy. If <code>WORDPRESS_API_URL</code> is unset, the static fallback is served for everything.</span></div>
-    <div><span class="k">wp-config.php</span><span class="v"><code>APC_REVALIDATE_URL=https://&lt;frontend&gt;/api/revalidate</code> + <code>APC_REVALIDATE_SECRET=&lt;same&gt;</code> for instant on-demand ISR. Without it, edits still appear within 1&nbsp;hour (safety-net revalidate).</span></div>
+    <div><span class="k">Vercel env</span><span class="v"><code>WORDPRESS_API_URL=https://cms.studiochitrarupa.net/wp-json/anup/v1</code>, <code>REVALIDATE_SECRET=&lt;random&gt;</code>, and <code>NEXT_PUBLIC_SITE_URL=https://www.anuppaulmfiap.com</code> (Production + Preview), then redeploy. If <code>WORDPRESS_API_URL</code> is unset, the static fallback is served for everything.</span></div>
+    <div><span class="k">wp-config.php</span><span class="v"><code>APC_REVALIDATE_URL=https://www.anuppaulmfiap.com/api/revalidate</code> + <code>APC_REVALIDATE_SECRET=&lt;same&gt;</code> for instant on-demand ISR. Without it, edits still appear within 1&nbsp;hour (safety-net revalidate).</span></div>
+    <div><span class="k">Canonical domain</span><span class="v">The apex <code>anuppaulmfiap.com</code> 308-redirects to <code>www.anuppaulmfiap.com</code>, so <strong>www is canonical</strong>. Set <code>NEXT_PUBLIC_SITE_URL</code> to the <code>www</code> form so <code>sitemap.xml</code>/<code>robots.txt</code>/OG list canonical URLs (no redirect hop), and submit the <code>www</code> property in Search Console.</span></div>
     <div><span class="k">next.config</span><span class="v"><code>images.remotePatterns</code> must allow the WordPress media host.</span></div>
   </div>
 
@@ -671,7 +679,7 @@
     from the CMS (<code>getAbout()</code> / <code>getSettings()</code>); nav album labels follow CMS categories;
     <code>sitemap.xml</code>/<code>robots.txt</code> + default Open Graph image added; per-field CMS fallback merge so empty
     WordPress fields never blank the live site. <strong>v1:</strong> initial handover (Work albums + homepage carousel CMS-backed).</p>
-    Anup Paul Photography — Website Management Handbook · v2, July 2026. Technical details reflect the codebase at the time
+    Anup Paul Photography — Website Management Handbook · Final edition, July 2026. Technical details reflect the codebase at the time
     of writing and may evolve; confirm against the live repository.
   </div>
 </section>
